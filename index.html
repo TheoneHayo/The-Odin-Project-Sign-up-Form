@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Form</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <div class="logo-section">
+        <img src="images/odin-lined.png" alt="Odin Logo">
+        <h1>ODIN</h1> 
+      </div>
+      <div class="image-credit">
+        <p>
+          Photo by <a href="https://unsplash.com/@haliewestphoto?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash" target="_blank">Halie West</a>
+          on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash" target="_blank">Unsplash</a>
+        </p>
+      </div>
+    </div>
+    <div class="form-section">
+      <div class="intro-text">
+        <p> <strong>This is not a real online service! You know you need something<br>
+           like this in your life to help you realize your deepest dreams.<br>
+           Sign UP <span id="now"> now</span> to get started.<br><br>
+           You <span id="know">know</span> you want to.</strong>
+        </p>
+
+      </div>
+      <form action="#">
+        <h2>Let's do this!</h2>
+        <div class="form-row">
+          <div class="input-group">
+            <label for="first_name">First Name</label><br>
+            <input type="text" id="first_name" required>
+          </div>
+          <div class="input-group">
+            <label for="last_name">Last Name</label><br>
+            <input type="text" id="last_name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label for="email">Email</label><br>
+            <input type="email" id="email" required>
+          </div>
+          <div class="input-group">
+            <label for="phone">Phone Number</label><br>
+            <input type="tel" id="phone" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="input-group">
+            <label for="password">Password</label><br>
+            <input type="password" id="password" required>
+          </div>
+          <div class="input-group">
+            <label for="confirm_password">Confirm Password</label><br>
+            <input type="password" id="confirm_password" required>
+          </div>
+        </div>
+        <button type="submit">Create Account</button>
+      </form>
+      <p class="login-text">Already have an account? <a href="#" id="log in">Log in</a></p>
+    </div>
+  </div>
+</body>
+</html>
